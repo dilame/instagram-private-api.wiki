@@ -51,3 +51,4 @@ Bluebird.try(() => android.account.login(process.env.IG_USERNAME, process.env.IG
 
 </details>
 
+There are also likes and follows implemented. 
