@@ -1,3 +1,7 @@
+We are glad to announce the next 2.x.x version of this library. It's a big release. We have significantly expanded the functionality and capabilities. The library turned into a monorepository and now it's a set of libraries, connected in an ecosystem:
+
+
+
 |package name|description|
 |------------|-----------|
 |@igpapi/android| Basically it's just an improved version of the public `instagram-private-api`.  |
