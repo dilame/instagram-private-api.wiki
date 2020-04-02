@@ -18,7 +18,7 @@ I can't publish the full feature list, because it would be very big. There are a
 # @igpapi/chrome
 This package uses a real chromium browser under the hood. While debugging on your desktop OS you can watch, how the browser is opened and executes some magic for you. On a production server, the browser executes in headless mode, this means that there is no graphic UI on the display, but it exists in your server's memory. So you can run it on every server just like any other npm package.
 It gives you the most real human-like behavior on the market.
-For example, it is known that bare Instagram challenges work unstable now. This problem is fairly simple was resolved in this module.
+For example, it is known that bare Instagram challenges work unstable now. This problem was fairly simple resolved in this module.
 
 <details>
 
