@@ -13,7 +13,23 @@ We are glad to announce the next 2.x.x version of this library. It's a big relea
 
 You can share one session between all these libraries. For example, you can log in with `@igpapi/android`, and pass this session to any other library, it will work.
 
+## F.A.Q.
+
+<details>
+<summary>How to see the full feature list?</summary>
+Open the Instagram app on your IOS/Android phone and watch the abilities. We support most of them. 
 I can't publish the full feature list, because it would be very big. There are a lot of functions. So please, don't ask me about it. Better ask me if it supports the feature you need.
+</details>
+<details>
+<summary>What's with action blocks?</summary>
+We are selling only API Client, not a magic pill. If you want to use it for spam - it’s up to you how to cook it right. Every spammer has got his own strategy to avoid blocks.
+Most of our clients are not spammers. Someone builds auto-posting service, someone direct-bot. Someone spamming. We got API client for all these purposes.
+</details>
+<details>
+<summary>Is is SaaS?</summary>
+No, it's a bare autonomic library.
+</details>
+
 
 # @igpapi/chrome
 This package uses a real chromium browser under the hood. While debugging on your desktop OS you can watch, how the browser is opened and executes some magic for you. On a production server, the browser executes in headless mode, this means that there is no graphic UI on the display, but it exists in your server's memory. So you can run it on every server just like any other npm package.
