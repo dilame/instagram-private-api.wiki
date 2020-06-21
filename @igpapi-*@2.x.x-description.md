@@ -27,7 +27,7 @@ Most of our clients are not spammers. Someone builds auto-posting service, someo
 </details>
 <details>
 <summary>Is is SaaS?</summary>
-No, it's a bare autonomic library.
+No, it communicates directly with Instagram servers, without any middle-layer.
 </details>
 
 <details>
