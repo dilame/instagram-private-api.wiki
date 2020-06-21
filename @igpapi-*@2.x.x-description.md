@@ -31,13 +31,6 @@ No, it communicates directly with Instagram servers, without any middle-layer.
 </details>
 
 <details>
-<summary>Can i get a trial?</summary>
-No.
-As I said previously, it's a bare autonomic library. Let's be honest - you don't want to be dependent on third-party servers. So we don't have any servers, and once you install the library -  you can use it forever. 
-That's the reason why we don't have a trial.
-</details>
-
-<details>
 <summary>Is it backward-compatible with V1?</summary>
 Unfortunately, we were not able to save backward compatibility. But there is not too much code to refactor for you. The main incompatibility is in `ig.state`. You'll just need to refactor this part of your code. BTW state management is the place where the new lib really shines.
 Everything other (repositories, services, entities) remains with the good old interface. 
